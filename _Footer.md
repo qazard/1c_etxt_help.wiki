@@ -1,0 +1,1 @@
+[1С БСП шпаргалка](https://koder.by/bsp_shpargalka.php)
