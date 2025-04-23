@@ -84,3 +84,5 @@
 	КонецПопытки
 
 ```
+
+[Про zip описание на оф сайте](https://its.1c.ru/db/metod8dev/content/2323/hdoc)
